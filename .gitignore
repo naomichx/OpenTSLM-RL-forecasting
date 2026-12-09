@@ -13,10 +13,18 @@ raw_data
 **/data/*
 !**/data/.gitkeep
 
+opentslm_repo_guide.html
+
+
+naive_forecaster.py
+
 *.ts
 *.zip
 upload_to_huggingface.py
 
 dist/
-
+all_checkpoints/
+all_results/
+results_test/
+checkpoints_test/
 *.license
