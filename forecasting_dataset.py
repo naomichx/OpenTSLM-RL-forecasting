@@ -11,7 +11,7 @@ TEST_FRAC = 0.1
 VAL_FRAC = 0.1
 HORIZON = 2          # number of future points to predict
 MIN_CONTEXT = 20     # drop series shorter than MIN_CONTEXT + HORIZON
-MAX_TS_LENGTH = 512 # e.g. 1000 for a small prototype; None = use all
+MAX_TS_LENGTH = 512 # None = use all
 EOS_TOKEN = ""       # filled later from model.get_eos_token() when training
 
 
